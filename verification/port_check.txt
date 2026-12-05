@@ -1,0 +1,6 @@
+source lean-verified/Proofs/C2Common.lean 255 lines -> OeisA055246/C2Common.lean | identical after undoing the port: True
+source lean-verified/Proofs/A055246.lean 300 lines -> OeisA055246/Proof.lean | identical after undoing the port: True
+ported files that differ from source after undoing the port: []
+.lean files: 9 | without module header: [] | over 10,000 lines: [] | longest: 304 lines
+Challenge.lean: 60 lines, 2964 bytes
+keyword hits outside comments: [('Challenge.lean', 'sorry')]

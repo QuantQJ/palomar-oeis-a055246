@@ -1,0 +1,8 @@
+info: OeisA055246/Proof.lean:301:0: 'C2.A055246_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OeisA055246/Proof.lean:302:0: 'C2.A055246_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OeisA055246/Proof.lean:303:0: 'C2.cantorErased_eq_map_a055246' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OeisA055246/Proof.lean:304:0: 'C2.A055246_cantor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:66:0: 'Verify.A055246_name' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:67:0: 'Verify.A055246_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:68:0: 'Verify.solution_jeffery_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:69:0: 'OeisA055246.jeffery_pow' depends on axioms: [propext, Classical.choice, Quot.sound]

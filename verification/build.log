@@ -1,0 +1,17 @@
+⚠ [9047/9058] Built Challenge (13s)
+warning: Challenge.lean:56:8: declaration uses `sorry`
+✔ [9049/9058] Built Statements (13s)
+✔ [9051/9058] Built OeisA055246.C2Common (13s)
+ℹ [9052/9058] Built OeisA055246.Proof (4.3s)
+info: OeisA055246/Proof.lean:301:0: 'C2.A055246_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OeisA055246/Proof.lean:302:0: 'C2.A055246_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OeisA055246/Proof.lean:303:0: 'C2.cantorErased_eq_map_a055246' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OeisA055246/Proof.lean:304:0: 'C2.A055246_cantor' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [9053/9058] Built OeisA055246 (3.0s)
+✔ [9055/9058] Built Solution (4.0s)
+ℹ [9057/9058] Built Verify (3.9s)
+info: Verify.lean:66:0: 'Verify.A055246_name' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:67:0: 'Verify.A055246_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:68:0: 'Verify.solution_jeffery_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:69:0: 'OeisA055246.jeffery_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (9058 jobs).
